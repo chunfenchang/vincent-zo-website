@@ -1,0 +1,17 @@
+{
+  "route": "/works/digital-painting/",
+  "title": "DIGITAL PAINTING｜Vincent Zo",
+  "description": "PAINTING STUDIES — Vincent Zo portfolio project with 3 artwork images.",
+  "image": "/assets/portfolio/digital-painting/01.jpg",
+  "category": "/works/",
+  "group": "繪畫與素描",
+  "label": "DIGITAL PAINTING",
+  "cover": "/assets/portfolio/digital-painting/01.jpg",
+  "order": 12,
+  "tag": "09 · PAINTING STUDIES",
+  "media": "3 IMAGES",
+  "portfolio_order": 13,
+  "portfolio_group": "概念設計",
+  "portfolio_title": "DIGITAL PAINTING",
+  "portfolio_note": "繪畫與素描"
+}

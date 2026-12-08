@@ -1,0 +1,17 @@
+{
+  "route": "/works/3d-modeling/",
+  "title": "3D MODELING｜Vincent Zo",
+  "description": "3D ART — Vincent Zo portfolio project with 2 artwork images.",
+  "image": "/assets/portfolio/3d-modeling/01.jpg",
+  "category": "/works/",
+  "group": "3D 建模",
+  "label": "3D MODELING",
+  "cover": "/assets/portfolio/3d-modeling/01.jpg",
+  "order": 15,
+  "tag": "12 · 3D ART",
+  "media": "2 IMAGES",
+  "portfolio_order": 16,
+  "portfolio_group": "概念設計",
+  "portfolio_title": "3D MODELING",
+  "portfolio_note": "3D 建模"
+}

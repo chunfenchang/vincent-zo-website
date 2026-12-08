@@ -1,0 +1,17 @@
+{
+  "route": "/works/meissa/",
+  "title": "MEISSA — THE HEAD OF ORIONIS｜Vincent Zo",
+  "description": "CHARACTER CONCEPT — Vincent Zo portfolio project with 2 artwork images.",
+  "image": "/assets/portfolio/meissa/01.jpg",
+  "category": "/works/",
+  "group": "角色與遊戲美術",
+  "label": "MEISSA — THE HEAD OF ORIONIS",
+  "cover": "/assets/portfolio/meissa/01.jpg",
+  "order": 9,
+  "tag": "05 · CHARACTER CONCEPT",
+  "media": "2 IMAGES",
+  "portfolio_order": 10,
+  "portfolio_group": "概念設計",
+  "portfolio_title": "MEISSA — THE HEAD OF ORIONIS",
+  "portfolio_note": "角色與遊戲美術"
+}
